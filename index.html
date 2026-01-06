@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .search-box {
+            text-align: center;
+        }
+
+        input[type="text"] {
+            width: 400px;
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 25px;
+            font-size: 16px;
+            border-radius: 20px;
+            border: none;
+            background-color: #1a73e8;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1558b0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="search-box">
+        <h2>Search</h2>
+
+        <!-- GETFORM FORM -->
+        <form action="https://getform.io/f/allgqnna" method="POST">
+            <input type="text" name="search_text" placeholder="Search here..." required>
+            <br>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+</body>
+</html>
